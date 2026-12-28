@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content'
 import BaseHead from '../components/BaseHead.astro'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts'
+import { SITE_TITLE } from '../consts'
 import { sortAndLimit, splitPostByMonth } from '../utils/sortAndLimit'
 import { dayFormatter, formatMonth } from '../utils/dateFormat'
 const linked = getCollection('linked')
@@ -17,7 +17,10 @@ const formatDay = (pubDate: string) => dayFormatter.format(new Date(pubDate))
 <!doctype html>
 <html lang="en">
   <head>
-    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    <BaseHead
+      title={`Archive - ${SITE_TITLE}`}
+      description="All posts and links published on Appjeniksaan, about web development, building apps and software in general."
+    />
   </head>
   <body>
     <Header />
@@ -38,7 +41,7 @@ const formatDay = (pubDate: string) => dayFormatter.format(new Date(pubDate))
                 </div>
                 <h3 class="font-display text-2xl text-balance text-sky-700 uppercase lg:text-3xl dark:text-sky-300 tracking-tighter">
                   <a
-                    href={`/${item.collection}/${item.id}`}
+                    href={`/${item.collection}/${item.id}/`}
                     class="hover:text-sky-950 dark:hover:text-sky-100"
                   >
                     {item.data.title}

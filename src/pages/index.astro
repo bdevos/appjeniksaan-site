@@ -27,7 +27,7 @@ const items = sortAndLimit(await linked, await posts, 10)
         items.map((item) => (
           <article>
             <h1>
-              <a href={item.data.href ?? `${item.collection}/${item.id}`}>
+              <a href={item.data.href ?? `/${item.collection}/${item.id}/`}>
                 {item.data.title}
               </a>
             </h1>

@@ -6,6 +6,7 @@ import Header from '../../components/Header.astro'
 import Footer from '../../components/Footer.astro'
 import Subheading from '../../components/Subheading.astro'
 import { SITE_DESCRIPTION } from '../../consts'
+import { excerpt } from '../../utils/excerpt'
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts')
@@ -24,7 +25,7 @@ const { Content } = await render(post)
   <head>
     <BaseHead
       title={post.data.title}
-      description={post.data.description ?? SITE_DESCRIPTION}
+      description={post.data.description ?? excerpt(post) ?? SITE_DESCRIPTION}
     />
   </head>
   <body>

@@ -1,7 +1,6 @@
 ---
 import { getCollection } from 'astro:content'
 import BaseHead from '../../components/BaseHead.astro'
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts'
 import { dateFormatter } from '../../utils/dateFormat'
 import Header from '../../components/Header.astro'
 import Footer from '../../components/Footer.astro'
@@ -16,12 +15,19 @@ export async function getStaticPaths() {
 }
 
 const book = Astro.props
+
+const authors = new Intl.ListFormat('en-US').format([book.data.author].flat())
+const title = `${book.data.title} by ${authors}`
+const translation = book.data.translation
+  ? `, translated by ${book.data.translation},`
+  : ''
+const description = `I finished reading ${title}${translation} on ${dateFormatter.format(book.data.completed)}.`
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    <BaseHead title={title} description={description} />
   </head>
   <body>
     <Header />

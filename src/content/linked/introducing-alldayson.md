@@ -4,7 +4,7 @@ href: https://AllDaysOn.app
 pubDate: 2026-11-02 07:01
 ---
 
-Writing about [feature creep](/posts/feature-creep-and-ai) a few months ago made me want to go all out with an app concept. So instead of my minimal, keep it as simple as possible, don't overdo it, aesthetic, I wanted to really open up the floodgates and go against everything I said in that post.
+Writing about [feature creep](/posts/feature-creep-and-ai/) a few months ago made me want to go all out with an app concept. So instead of my minimal, keep it as simple as possible, don't overdo it, aesthetic, I wanted to really open up the floodgates and go against everything I said in that post.
 
 ## A habit tracker
 

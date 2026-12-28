@@ -5,6 +5,7 @@ import Header from '../../components/Header.astro'
 import Footer from '../../components/Footer.astro'
 import BaseHead from '../../components/BaseHead.astro'
 import Subheading from '../../components/Subheading.astro'
+import { excerpt } from '../../utils/excerpt'
 
 export async function getStaticPaths() {
   const linked = await getCollection('linked')
@@ -24,7 +25,7 @@ const { Content } = await render(linked)
   <head>
     <BaseHead
       title={linked.data.title}
-      description={`Linked to: ${linked.data.href}`}
+      description={excerpt(linked) ?? `Linked to: ${linked.data.href}`}
     />
   </head>
   <body>
