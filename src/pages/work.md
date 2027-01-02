@@ -14,6 +14,18 @@ My take on a habit tracker. It started with marking days with emoji, and then I 
 - Platform: iOS
 - Website: [alldayson.app](https://alldayson.app)
 
+## [Pannetjes](https://pannetjes.nl/app/en/)
+
+A rain radar for the Netherlands. It shows the current showers above the country and which way the rain is predicted to move. You can drag the rain through time to find a dry moment to head out. It also has hourly and daily weather predictions, and with the widgets you can keep an eye on the weather without ever opening the app. It's all powered by open data from KNMI, the Dutch weather institute.
+
+You can also style the map and the rain, to make keeping track of the weather a bit more personal.
+
+There is also a simplified web version at [pannetjes.nl](https://pannetjes.nl). It only tracks the showers and only for your current location. No weather predictions, custom styling or managing multiple locations.
+
+- Platform: iOS, iPadOS, macOS, www
+- App: [pannetjes.nl/app](https://pannetjes.nl/app/en/)
+- Web version: [pannetjes.nl](https://pannetjes.nl)
+
 ## [PeekCard](https://peekcard.app)
 
 I wanted an app that could store QR codes and barcodes, but not do much else. The most important part for me was that I could put a QR code or barcode in a widget, to make it easily accessible from my iPhone home screen.
